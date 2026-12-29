@@ -1,0 +1,13 @@
+
+
+Student :
+  Name : Jon Doe
+  Age : 34
+  City : Tal-Aviv
+  Country : Israel
+Grades :
+  - 78
+  - 67
+  - 98   
+College : HIT
+IsFemale : False
